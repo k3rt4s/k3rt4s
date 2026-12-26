@@ -24,9 +24,9 @@ Most of the work sits at the intersection of DevSecOps, governance, automation, 
 
 - 19+ years in technology, from desktop technician to CIO/CISO
 - Fractional CISO/CIO work through Tectori since 2024
-- Security architecture and AI policy automation at HCA Healthcare: a governed redline pipeline that revived an 18-month-stalled policy effort, and an enterprise security-tooling inventory reconciled from seven sources across a 300,000-employee organization
-- CIO/CISO at Ncontracts and CISO at Ingo Money; built and led security, IT, compliance, cloud operations, and DevSecOps teams from scratch
-- Helped scale Ncontracts from $10M to $100M ARR through organic growth and four acquisitions
+- Security architecture and AI policy automation at a national healthcare system: a governed redline pipeline that revived an 18-month-stalled policy effort, and an enterprise security-tooling inventory reconciled from seven sources across a 300,000-employee organization
+- CIO/CISO at a risk-management SaaS company and CISO at a fintech payments company; built and led security, IT, compliance, cloud operations, and DevSecOps teams from scratch
+- Helped scale that SaaS company from $10M to $100M ARR through organic growth and four acquisitions
 - Built and sustained programs aligned to SOC 2, HITRUST, ISO 27001, NIST 800-53, PCI DSS, HIPAA, and CSA STAR
 - Project and platform delivery across small businesses through enterprise environments
 - Former instructor for Security+ and CISSP, teaching at Vanderbilt, Columbia, NYU, UPenn, and Georgia Tech boot camps, plus Nashville Software School
